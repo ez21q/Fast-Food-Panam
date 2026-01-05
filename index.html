@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Fast Foods 11e & 20e</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #0b0b0f;
+      color: #fff;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      min-height: 100vh;
+    }
+    .hero-image {
+      flex: 1;
+      min-width: 300px;
+      background-image: url("https://images.unsplash.com/photo-1604908177522-4293c1d8b40c");
+      background-size: cover;
+      background-position: center;
+    }
+    .content {
+      flex: 1;
+      padding: 40px;
+      background: linear-gradient(135deg, #0b0b0f, #151528);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      color: #ff3c9e;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 25px;
+      border-radius: 6px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    ul {
+      list-style: none;
+      line-height: 1.8;
+    }
+
+    li {
+      margin-bottom: 10px;
+      padding-left: 10px;
+      border-left: 3px solid #00f0ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #0b0b0f;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 900px) {
+      header {
+        flex-direction: column;
+      }
+
+      .hero-image {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="hero-image"></div>
+
+  <div class="content">
+    <h1>Fast-Foods du 11e & 20e</h1>
+
+    <input type="text" placeholder="Rechercher un fast-food...">
+
+    <ul>
+      <li>Big Fernand Oberkampf – 112 Rue Oberkampf, 75011</li>
+      <li>O'Tacos Pyrénées – 52 Rue des Pyrénées, 75020</li>
+      <li>McDonald's Belleville – 31 Bd de Belleville, 75011</li>
+      <li>Burger King Gambetta – 4 Avenue Gambetta, 75020</li>
+      <li>Le Kebab du Coin – 15 Rue de la Roquette, 75011</li>
+      <li>Tasty Crousty – 98 Avenue de la République, 75020</li>
+      <li>100 Crousty – 70 Bd de Ménilmontant, 75020</li>
+      <li>Straters Kebab – Rue des Pyrénées, 75020</li>
+      <li>Surpriz Berliner Kebab – 110 Rue Oberkampf, 75011</li>
+      <li>Parsley Oberkampf – 76 Rue Oberkampf, 75011</li>
+      <li>Couronne Food – 99 Rue Jean-Pierre Timbaud, 75011</li>
+      <li>Panini Jourdain – 16 Rue des Rigoles, 75020</li>
+      <li>Impact Berliner Kebab – 119 Rue du Chemin Vert, 75011</li>
+      <li>Maxin Chicken – 8 Rue du Chemin Vert, 75011</li>
+      <li>PNY Burger – 1 Rue Perrée, 75011</li>
+      <li>Kebab de Ménilmontant – Bd de Ménilmontant, 75011</li>
+    </ul>
+  </div>
+</header>
+
+<footer>
+  © Fast Foods Paris — Simple, efficace.
+</footer>
+
+</body>
+</html>
